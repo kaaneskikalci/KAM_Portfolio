@@ -79,7 +79,7 @@ in an ultimate, and four of the skills make you choose one of two branches.
 ## Key systems
 
 ### 1. Timed-hit runes
-A directional rune appears during an attack: press the matching arrow within the
+A rune prompt appears during an attack: press the matching key (Q, E, Z or X) within the
 **1.0 s** window for **Success (×1.3)**, or at its centre for **Perfect (×1.5)**. After
 three hits in a row the window shrinks toward a minimum, so streaks get harder. This
 keeps a menu-driven fight from becoming automatic. The rune doesn't own the damage: it
