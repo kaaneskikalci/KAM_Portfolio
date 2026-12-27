@@ -178,11 +178,11 @@ skill-tree build-crafting, balance and audiovisual feel.
 - **The timed hit was the right bet.** The assumption that players want an active
   moment inside a turn-based system held up under test.
 - **The UI was undermining systems players otherwise liked.** Only 58.3% found the
-  exploration-to-combat transition fluid. The skill tree scored only middling because players
-  were fighting the interface to spend points, not because they disliked the skills.
+  exploration-to-combat transition fluid. The skill tree scored only middling, probably because
+  players were fighting the interface to spend points, not because they disliked the skills.
   One tester rated the rune and skill tree 5/5 and still called the game unbalanced,
-  because the UI never explained why they died. Players called the UI confusing, and unclear
-  feedback made the game itself feel unfair.
+  probably because the UI never explained why they died. Players called the UI confusing; our
+  reading is that unclear feedback made the game itself feel unfair.
 
 **What changed.** The playtest produced a three-part action plan; only part of it
 made it into the final build (9 June 2026):
