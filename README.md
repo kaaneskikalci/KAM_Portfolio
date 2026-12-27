@@ -99,8 +99,9 @@ turn** — execution is validated before anything is consumed.
 [`PlayerStats.cs`](Assets/Scripts/Core/Stats/PlayerStats.cs)
 
 ### 3. Readable turn order and enemy intent
-Speed sets turn order and buffs/debuffs re-sort it. Enemies show their next intent and
-the HUD previews damage, so combat is planned, not guessed. Combos reward consecutive
+Speed sets turn order and buffs/debuffs re-sort it. Each enemy picks its next
+intent ahead of its turn, and the HUD previews
+damage; showing the intent on the HUD is still open. Combos reward consecutive
 attacks and break when you take damage or defend.
 → [`TurnSystem/`](Assets/Scripts/Combat/TurnSystem) ·
 [`EnemyIntent.cs`](Assets/Scripts/Core/Combat/EnemyIntent.cs) ·
@@ -180,8 +181,8 @@ skill-tree build-crafting, balance and audiovisual feel.
   exploration-to-combat transition fluid. The skill tree scored only middling because players
   were fighting the interface to spend points, not because they disliked the skills.
   One tester rated the rune and skill tree 5/5 and still called the game unbalanced,
-  because the UI never explained why they died. Unclear feedback doesn't read as
-  "confusing"; it reads as "unfair".
+  because the UI never explained why they died. Players called the UI confusing, and unclear
+  feedback made the game itself feel unfair.
 
 **What changed.** The playtest produced a three-part action plan; only part of it
 made it into the final build (9 June 2026):
